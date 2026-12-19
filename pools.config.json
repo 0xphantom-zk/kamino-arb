@@ -1,0 +1,127 @@
+{
+  "updatedAt": "2026-12-19T20:09:21.161Z",
+  "totalPairs": 6,
+  "totalPools": 12,
+  "pools": [
+    {
+      "pairSymbol": "WSOL/USELESS",
+      "tokenMint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "raydium_cpmm",
+      "poolAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "feeBps": 25,
+      "tvlUsd": 2687294,
+      "volume24hUsd": 1617636
+    },
+    {
+      "pairSymbol": "WSOL/USELESS",
+      "tokenMint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "meteora_dlmm",
+      "poolAddress": "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V",
+      "feeBps": 20,
+      "tvlUsd": 269221,
+      "volume24hUsd": 363803
+    },
+    {
+      "pairSymbol": "WSOL/ANSEM",
+      "tokenMint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "meteora_dlmm",
+      "poolAddress": "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN",
+      "feeBps": 20,
+      "tvlUsd": 109587,
+      "volume24hUsd": 165569
+    },
+    {
+      "pairSymbol": "WSOL/ANSEM",
+      "tokenMint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "poolAddress": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "feeBps": 25,
+      "tvlUsd": 705968,
+      "volume24hUsd": 494218
+    },
+    {
+      "pairSymbol": "WSOL/CLAUDIA",
+      "tokenMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "meteora_dlmm",
+      "poolAddress": "4XtavTkbwQpoTiQWswbyvBF3z4Cj5CjjfGGiDMZFk116",
+      "feeBps": 75,
+      "tvlUsd": 267404,
+      "volume24hUsd": 166994
+    },
+    {
+      "pairSymbol": "WSOL/CLAUDIA",
+      "tokenMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "feeBps": 25,
+      "tvlUsd": 521307,
+      "volume24hUsd": 429723
+    },
+    {
+      "pairSymbol": "WSOL/AgenC",
+      "tokenMint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "meteora_dlmm",
+      "poolAddress": "9WAuHHeF46Dws4Mym3u8yq8CVm1MK9ZTrgn8WCTLwoLx",
+      "feeBps": 100,
+      "tvlUsd": 86852,
+      "volume24hUsd": 98367
+    },
+    {
+      "pairSymbol": "WSOL/AgenC",
+      "tokenMint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "poolAddress": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "feeBps": 25,
+      "tvlUsd": 248302,
+      "volume24hUsd": 1241611
+    },
+    {
+      "pairSymbol": "WSOL/TWO",
+      "tokenMint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "meteora_dlmm",
+      "poolAddress": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
+      "feeBps": 200,
+      "tvlUsd": 123453,
+      "volume24hUsd": 101947
+    },
+    {
+      "pairSymbol": "WSOL/TWO",
+      "tokenMint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "poolAddress": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "feeBps": 25,
+      "tvlUsd": 144943,
+      "volume24hUsd": 385538
+    },
+    {
+      "pairSymbol": "WSOL/PINO",
+      "tokenMint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "meteora_dlmm",
+      "poolAddress": "7r2SQ9Pbs3GLqEF6qcyKoG89hywWsVcEhoqo5h1CpZBf",
+      "feeBps": 250,
+      "tvlUsd": 130682,
+      "volume24hUsd": 103403
+    },
+    {
+      "pairSymbol": "WSOL/PINO",
+      "tokenMint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "wsolMint": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "poolAddress": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+      "feeBps": 25,
+      "tvlUsd": 137484,
+      "volume24hUsd": 279404
+    }
+  ]
+}

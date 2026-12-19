@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+.env
+.env.*
+!.env.example
+
+# The app loads secrets from environment variables.
+src/config/env.ts
